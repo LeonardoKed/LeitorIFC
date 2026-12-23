@@ -35,3 +35,5 @@ Na árvore de estrutura, expanda pavimentos e categorias para localizar elemento
 Use a busca na árvore para filtrar por nome, categoria, pavimento ou ID IFC. Os controles de visibilidade dos grupos filtrados afetam apenas os elementos exibidos no resultado.
 
 Em **Corte do modelo**, escolha X, Y ou Z e ajuste a posição para inspecionar o interior. Use **Inverter lado visível** para trocar o lado exibido e **Limpar** para remover o corte. Os eixos correspondem às coordenadas da cena.
+
+Use **Ocultar grade** no painel de visualização para remover a grade do plano; clique em **Mostrar grade** para exibi-la novamente.
